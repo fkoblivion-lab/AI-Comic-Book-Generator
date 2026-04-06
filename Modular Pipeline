@@ -1,0 +1,39 @@
+//AI Comic Book Maker – Modular Pipeline
+Step 1: Style Input
+User selects art style(s): e.g., DC Batman, manga, noir, etc.
+AI stores style embeddings for use across panels.
+This ensures visual consistency in line work, coloring, lighting, and character design.
+
+Step 2: Frame/Layout Generator
+AI builds panel layout according to the scene description:
+Number of panels per page
+Panel size and shape
+Action focus (foreground/background)
+Output: empty page grid with bounding boxes for characters and backgrounds.
+
+Step 3: Environment/Setting Generation
+AI generates backgrounds/landscapes for each panel:
+City streets, rooftops, interiors, skies, alleys, etc.
+Can use style embeddings from Step 1 to match tone.
+Stored as reusable assets if multiple panels share the same setting.
+
+Step 4: Character Generation
+AI generates characters based on:
+Descriptions (appearance, clothing, pose)
+Style embeddings from Step 1
+Ensures consistency across panels (same hair, costume, proportions).
+Optionally, store key reference images to maintain continuity.
+
+Step 5: Action Placement
+AI places characters and props in panels according to action description:
+Fighting, walking, talking, running, etc.
+Automatically adjusts size, perspective, orientation to match panel layout.
+
+Step 6: User Dialogue Input
+User manually adds speech bubbles, captions, sound effects.
+Keeps human creativity for narrative and tone, while AI handles visuals.
+
+Step 7: Rendering & Assembly
+Panels are combined into full comic pages.
+Ensures proper page flow and panel order.
+Output: digital comic-ready (PDF, webcomic, or print-ready).
